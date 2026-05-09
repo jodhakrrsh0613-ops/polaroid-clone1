@@ -1,0 +1,261 @@
+.whats-new-page {
+  background-color: #ffffff;
+  color: #000000;
+  min-height: 100vh;
+  font-family: var(--font-primary);
+}
+
+/* Header & Promo */
+.promo-banner {
+  background-color: #000000;
+  color: #ffffff;
+  height: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  font-size: 7px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1001;
+}
+
+.whats-new-header {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 25px;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  z-index: 1000;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.header-container {
+  width: 100%;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.header-nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.header-nav.right {
+  justify-content: flex-end;
+}
+
+.header-nav a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  white-space: nowrap;
+}
+
+.header-logo .logo-text {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 28px;
+  text-transform: lowercase;
+}
+
+/* Main Content Wrapper */
+.whats-new-main {
+  padding-top: 105px;
+  padding-bottom: 100px;
+}
+
+.article-container {
+  max-width: 800px;
+  /* Constrained width like Music page */
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.article-meta {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 20px;
+  color: #666;
+  text-align: center;
+}
+
+.article-title {
+  font-family: var(--font-heading);
+  font-size: 42px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.hero-section-flex {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+.article-hero-image {
+  flex: 1.4;
+  margin-bottom: 0 !important;
+}
+
+.article-hero-image img {
+  width: 100%;
+  display: block;
+}
+
+.article-intro-side {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #1a1a1a;
+  text-align: left;
+  font-weight: 500;
+}
+
+.article-intro-side p {
+  margin-bottom: 20px;
+}
+
+/* Article Sections */
+.article-section {
+  margin-bottom: 120px;
+}
+
+.section-quote {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.section-author {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.section-image-main {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.section-image-main img {
+  width: 100%;
+  display: block;
+}
+
+.section-details {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 40px;
+  color: #666;
+  text-align: center;
+}
+
+.section-text-block {
+  margin-bottom: 60px;
+}
+
+.section-text-block h3 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.section-text-block p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.section-image-secondary {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.section-image-secondary img {
+  width: 100%;
+  display: block;
+}
+
+.cta-link {
+  display: block;
+  font-size: 18px;
+  font-weight: 800;
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Product Cards Section */
+.product-showcase {
+  border-top: 1px solid #eeeeee;
+  padding-top: 80px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.product-card-mini {
+  text-align: center;
+}
+
+.product-card-mini img {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.product-card-mini h4 {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.product-card-mini p {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Footer Section */
+.cameras-footer {
+  background-color: #ffffff;
+  padding: 100px 40px 0;
+  border-top: 1px solid #eeeeee;
+}
+
+@media (max-width: 768px) {
+  .article-title {
+    font-size: 36px;
+  }
+
+  .section-quote {
+    font-size: 22px;
+  }
+
+  .product-showcase {
+    grid-template-columns: 1fr;
+  }
+}
